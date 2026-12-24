@@ -41,7 +41,7 @@ O Robot Educ 4.0 é uma célula de manufatura flexível, didática e de baixo cu
 
 ## Vídeos
 
-- [Funcionamento completo]([COLE_AQUI_O_LINK_DO_YOUTUBE](https://www.youtube.com/shorts/h8iSwA39bC0))
+- [Funcionamento completo](https://www.youtube.com/shorts/h8iSwA39bC0)
 
 ## Hardware
 
