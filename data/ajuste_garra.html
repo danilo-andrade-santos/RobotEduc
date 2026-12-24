@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuste Garra</title>
+    <link rel="stylesheet" href="assets/estilo.css?v=18">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="div-icones">
+            <div class="icones"><img src="assets/icons/braco_robotico_.png" alt="" width="120px" height="110px"></div>
+        </div>
+
+        <div class="container-status">
+            <div class="layout">
+
+                <div class="armario">
+                    <div class="placeholder"></div>
+                    <div class="posicoes" id="posicao_1"></div>
+                    <div class="posicoes" id="posicao_2"></div>
+                    <div class="posicoes" id="posicao_3"></div>
+                    <div class="placeholder"></div>
+
+                    <div class="placeholder"></div>
+                    <div class="posicoes" id="posicao_4"></div>
+                    <div class="posicoes" id="posicao_5"></div>
+                    <div class="posicoes" id="posicao_6"></div>
+                    <div class="placeholder"></div>
+
+                    <div class="posicoes" id="posicao_10"><h1>E</h1></div> 
+                    <div class="posicoes" id="posicao_7"></div>
+                    <div class="posicoes" id="posicao_8"></div>
+                    <div class="posicoes" id="posicao_9"></div>
+                    <div class="posicoes" id="posicao_11"><h1>C</h1></div> 
+                </div>
+
+                <div class="servos-container">
+                    
+                    <div class="posicoes-servos">
+                        <label for="base" class="servos_inputs">Base
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="base" min="5" max="175" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="posicoes-servos">
+                        <label for="ombro" class="servos_inputs">Ombro
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="ombro" min="75" max="142" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="posicoes-servos">
+                        <label for="cotovelo" class="servos_inputs">Cotovelo
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="cotovelo" min="5" max="175" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="posicoes-servos">
+                        <label for="pulso_x" class="servos_inputs">Pulso_x
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="pulso_x" min="5" max="175" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="posicoes-servos">
+                        <label for="pulso_y" class="servos_inputs">Pulso_y
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="pulso_y" min="5" max="175" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="posicoes-servos">
+                        <label for="rotacao" class="servos_inputs">Rotação
+                            <div class="controle-slider">
+                                <button type="button" class="btn-ajuste btn-menos">-</button>
+                                <input type="range" class="porcentagem_servo" id="rotacao" min="5" max="175" value="90">
+                                <button type="button" class="btn-ajuste btn-mais">+</button>
+                                <span class="valor_servo">90</span>
+                            </div>
+                        </label>
+                    </div>
+
+                </div>     
+                
+                <div class="bnt texto" id="bnt-salvar"><h1>Salvar</h1></div>
+
+                <!-- CALIBRAÇÃO DA GARRA -->
+                <div class="calibracao-garra">
+                    <p class="calib-titulo">Calibração da garra</p>
+                    <label for="calib_garra" class="calib-label">Garra
+                        <div class="controle-slider">
+                            <button type="button" class="btn-ajuste btn-menos">-</button>
+                            <input type="range" class="porcentagem_servo" id="calib_garra" min="5" max="100" value="15">
+                            <button type="button" class="btn-ajuste btn-mais">+</button>
+                            <span id="calib_valor">90</span>
+                        </div>
+                    </label>
+                    <div class="calib-botoes">
+                        <button type="button" id="btn-garra-aberta">ABERTA</button>
+                        <button type="button" id="btn-garra-fechada">FECHADA</button>
+                    </div>
+                    <p class="calib-salvos">aberta: <span id="calib_aberta">--</span> | fechada <span id="calib_fechada">--</span></p>
+                </div>
+
+                <div class="barra-inferior">
+                    <a href="garra.html"><div class="menu"><img src="assets/icons/braco_robotico_.png" alt="" width="60px" height="55px"></div></a>
+                    <a href="home.html"><div class="menu"><img src="assets/icons/home.png" alt="" width="60px" height="55px"></div></a>
+                    <a href="armario.html"><div class="menu"><img src="assets/icons/Armario.png" alt="" width="60px" height="55px"></div></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/ajuste_garra.js?v=43"></script>
+
+    
+</body>
+</html>

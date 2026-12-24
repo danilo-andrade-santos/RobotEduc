@@ -1,0 +1,614 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ 
+a{
+    color: transparent;
+}
+ 
+label{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+}
+ 
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: #2a282e;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+ 
+img {
+  mix-blend-mode: multiply;
+}
+ 
+.container{
+    width: 500px;
+    height: 950px;
+    background: linear-gradient(180deg,blueviolet,black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+ 
+.titulo-div{
+    width: 100%;
+    height: 180px;
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+ 
+.titulo{
+    font-size: 68px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+}
+ 
+.container-icones{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+}
+ 
+.container-status{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.div-icones{
+    width: 100%;
+    height: 190px;
+    display:flex ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.icones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 130px;
+    background-color: rgb(151, 52, 218);
+    padding: 10px;
+    margin: 15px;
+    border-radius: 10px;
+}
+ 
+.status{
+    width: 245px;
+    height: 65px;
+    background-color: rgb(151, 52, 218);
+    padding: 5px;
+    margin: 10px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.sub-status{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    margin: 15px;
+}
+ 
+.status-centro{
+    width: 180px;
+    height: 65px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.texto {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #fff;
+}
+ 
+#operando{
+    background-color: rgb(60, 243, 60);
+}
+ 
+#parado{
+    background-color: red;
+}
+ 
+.barra-inferior{
+    display: flex;
+    flex-direction: row;
+    width: 380px;
+    height: 65px;
+    margin: 10px;
+    padding: 5px;
+    justify-content: space-between;
+}
+ 
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+    width: 60px;
+    height: 55px;
+    border-radius: 10px;
+}
+ 
+.armario {
+    width: 100%; 
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 60px); 
+    justify-content: center;
+    align-items: center;
+    gap: 25px 15px; 
+    padding: 10px 0;
+}
+ 
+.armarioP {
+    width: 100%; 
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 60px); 
+    justify-content: center;
+    align-items: center;
+    gap: 25px 15px; 
+    padding: 10px 0;
+}
+ 
+.placeholder {
+    width: 60px;
+    height: 60px;
+    visibility: hidden; 
+}
+ 
+.posicoes{
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #fff;
+}
+ 
+.layout{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:center;
+    width: 450px;
+    height: 780px;
+    padding: 15px;
+}
+.layout_config{
+     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:center;
+    width: 450px;
+    height: 680px;
+    padding: 15px;
+}
+ 
+.servos-container{
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    height: 180px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5px;
+}
+ 
+.posicoes-servos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.volume{
+    width: 180px;
+}
+ 
+.bnt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    cursor: pointer;
+}
+ 
+#Definir-pecas{
+    width: 200px;
+    background-color: blueviolet;
+}
+ 
+#bnt-iniciar{
+    width: 150px;
+    height: 50px;
+    background-color: blueviolet;
+}
+ 
+#bnt-parar{
+    width: 150px;
+    height: 50px;
+    margin: 5px;
+    background-color: red;
+}
+ 
+.numero_inserido{
+    margin: 7px;    
+}
+ 
+#nmr_peca {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+}
+ 
+#nmr_peca::-webkit-inner-spin-button,
+#nmr_peca::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+ 
+#visualizacao{
+    height: 200px;
+    width: 200px;
+    gap: 15px;
+}
+ 
+.posicoes-visualizar{
+    width: 55px;
+    height: 55px;
+    background-color: red;
+    border-radius: 50%;
+}
+ 
+.porcentagem_servo{
+    accent-color: blueviolet;
+    border: 3px solid black;
+}
+ 
+.servos_inputs{
+    display: grid;
+    grid-template-columns: 80px 1fr; 
+    align-items: center;             
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white; 
+}
+
+/* ===================================================================
+   NOVOS ESTILOS PARA OS BOTÕES DE + E - DOS SLIDERS
+   =================================================================== */
+.controle-slider {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-ajuste {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid #000;
+    border-radius: 4px;
+    background-color: #6618af;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+}
+
+.btn-ajuste:active {
+    background-color: #4a1080;
+}
+ 
+/* ===================================================================
+   ESTADOS DAS POSIÇÕES DO ARMÁRIO (LIVRE, OCUPADO E SELECIONADO)
+   =================================================================== */
+ 
+/* Livre (Verde quando o RFID não detecta peça) */
+.armario .posicoes.livre {
+    background-color: #28a745 !important;
+    border: 2px solid #1e7e34;
+    color: #ffffff;
+}
+ 
+/* Ocupado (Vermelho quando o RFID detecta peça) */
+.armario .posicoes.ocupada {
+    background-color: #dc3545 !important;
+    border: 2px solid #bd2130;
+    color: #ffffff;
+}
+ 
+/* Selecionado (Borda amarela em volta ao clicar na posição) */
+.armario .posicoes.posicao-ativa {
+    border: 3px solid #6618af !important;
+    box-shadow: 0 0 12px rgba(141, 20, 255, 0.8);
+}
+ 
+/* Página do processo: mesmas cores do armário (livre = verde, ocupada = vermelho) */
+.armario .posicoes-visualizar.livre {
+    background-color: #28a745 !important;
+    border: 2px solid #1e7e34;
+}
+ 
+.armario .posicoes-visualizar.ocupada {
+    background-color: #dc3545 !important;
+    border: 2px solid #bd2130;
+}
+ 
+/* Botão Salvar Desativado (Trava de segurança) */
+#bnt-salvar.desativado {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+ 
+.calibracao-garra {
+    margin: 10px auto;
+    padding: 8px 15px;
+    max-width: 360px;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 8px;
+}
+.calib-titulo {
+    margin: 0 0 4px 0;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 14px;
+}
+.calib-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #ffffff;
+}
+.calib-label input[type="range"] {
+    flex: 1;
+}
+.calib-botoes {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin: 6px 0;
+}
+.calib-botoes button {
+    flex: 1;
+    padding: 6px 4px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #6618af;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+}
+.calib-salvos {
+    margin: 0;
+    font-size: 0.85em;
+    color: #ffffff;
+}
+ 
+#armario-layout{
+    height: 700px;
+    display: flex;
+    justify-content: space-around;
+}
+/* Cole este trecho no final do seu estilo.css (não apague #operando e #parado) */
+
+#ligar{
+    background-color: rgb(60, 243, 60);
+}
+
+#desligar{
+    background-color: red;
+}
+
+/* Deixa os botões com cara de clicáveis */
+.botao-config{
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s, filter 0.1s;
+}
+
+.botao-config:hover{
+    filter: brightness(1.1);
+}
+
+.botao-config:active{
+    transform: scale(0.96);
+}
+
+/* Agrupa Ligar, Desligar, Manual e Artigo: centralizados na vertical */
+.grupo-botoes{
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.grupo-botoes .sub-status{
+    margin: 0;
+    padding: 0;
+    gap: 18px;
+}
+
+.grupo-botoes .status,
+.grupo-botoes .status-centro{
+    margin: 0;
+}
+
+.QRCODE{
+
+    background-color: #fff;
+    width: 150px;
+    height: 150px;
+}
+
+
+/* ===================================================================
+   RESPONSIVIDADE
+   O layout original (500x950) é mantido em telas que comportam.
+   Os blocos abaixo só entram em ação em telas menores.
+   =================================================================== */
+
+img { max-width: 100%; height: auto; }
+button, .bnt, .botao-config, .menu, .icones, .status, .status-centro { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+
+/* ---------- Telas com ALTURA menor que o container (950px) ---------- */
+@media (max-height: 960px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        align-items: flex-start;
+    }
+    .container {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+    /* alturas fixas viram flexíveis; a barra inferior continua no fim da tela */
+    .container > .layout,
+    .container > .layout_config,
+    .container > .container-status,
+    .container-status > .layout,
+    .layout > .layout {
+        height: auto;
+        flex: 1;
+    }
+    .container-status { width: 100%; }
+    .layout, .layout_config { gap: 12px; }
+    #armario-layout { height: auto; }
+    .servos-container { height: auto; gap: 10px; }
+}
+
+/* ---------- Telas com LARGURA menor que o container (500px) ---------- */
+@media (max-width: 520px) {
+    body { align-items: stretch; }
+
+    .container {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 0;
+    }
+
+    .layout,
+    .layout_config {
+        width: 100%;
+        max-width: 450px;
+        padding: 10px;
+    }
+
+    .barra-inferior {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .servos-container {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .calibracao-garra {
+        width: calc(100% - 20px);
+    }
+
+    /* grades de posições: encolhem se faltar espaço (máx. 60px, como no original) */
+    .armario {
+        grid-template-columns: repeat(5, minmax(0, 60px));
+        gap: 20px 10px;
+    }
+    .armarioP {
+        grid-template-columns: repeat(3, minmax(0, 60px));
+    }
+    .posicoes,
+    .placeholder {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+    .posicoes-visualizar {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+    #visualizacao {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+        grid-template-columns: repeat(3, minmax(0, 55px));
+    }
+
+    .titulo { font-size: clamp(44px, 14vw, 68px); }
+    .titulo-div { height: auto; min-height: 140px; margin: 0; }
+    .div-icones { height: 160px; }
+}
+
+/* ---------- Celulares estreitos (≤ 400px) ---------- */
+@media (max-width: 400px) {
+    .icones {
+        width: 130px;
+        height: 115px;
+        margin: 8px;
+    }
+    .container-icones { gap: 0; padding: 5px; }
+
+    .status { width: 220px; }
+    .status-centro { width: 160px; }
+
+    .servos_inputs { grid-template-columns: 62px 1fr; font-size: 14px; }
+    .porcentagem_servo { width: 100px; }
+    .controle-slider { gap: 4px; }
+}
+
+/* ---------- Celulares muito estreitos (≤ 340px) ---------- */
+@media (max-width: 340px) {
+    .porcentagem_servo { width: 80px; }
+    .icones { width: 115px; height: 105px; }
+}
