@@ -134,7 +134,7 @@ As posições ajustadas pela página ficam na RAM e se perdem ao reiniciar. Para
 | Tag aparece como “Sem cadastro” | Copie o ID para a tabela `PRODUTOS` no código |
 | Só um LCD funciona | Se os dois módulos I2C têm endereços diferentes |
 
-## Estrutura do repositório
+## Estrutura do repositório 
 
 ```
 RobotEduc/
